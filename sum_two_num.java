@@ -3,9 +3,9 @@ class main
 {
 	public static void main(Strings []args)
 	{
-	int a=10;
-	int b=20;
-	int c=a+b;
-	system.out.print("sum of two numbers"+c);
+	int n1=10;
+	int n2=20;
+	int sum=a+b;
+	system.out.print("sum of two numbers"+sum);
 	}
 }
